@@ -1,0 +1,272 @@
+<!DOCTYPE html><html class="dark" lang="pt-BR" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Marketing Command Center - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#31394d",
+                        "on-secondary-container": "#00566b",
+                        "tertiary-fixed": "#eddcff",
+                        "error": "#ffb4ab",
+                        "on-primary": "#522300",
+                        "on-secondary-fixed-variant": "#004e60",
+                        "surface-container-highest": "#2d3449",
+                        "on-tertiary": "#3b255a",
+                        "secondary-fixed-dim": "#4cd6ff",
+                        "on-secondary-fixed": "#001f28",
+                        "secondary-fixed": "#b7eaff",
+                        "on-surface-variant": "#e0c0af",
+                        "primary-container": "#ff7a00",
+                        "primary": "#ffb68b",
+                        "inverse-primary": "#994700",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#321200",
+                        "surface-container": "#171f33",
+                        "surface": "#0b1326",
+                        "tertiary-fixed-dim": "#d6bbfb",
+                        "primary-fixed-dim": "#ffb68b",
+                        "on-tertiary-container": "#422c61",
+                        "outline-variant": "#584235",
+                        "on-tertiary-fixed": "#250e44",
+                        "surface-variant": "#2d3449",
+                        "background": "#0b1326",
+                        "surface-dim": "#0b1326",
+                        "surface-container-high": "#222a3d",
+                        "secondary-container": "#14d1ff",
+                        "on-secondary": "#003543",
+                        "surface-tint": "#ffb68b",
+                        "on-background": "#dae2fd",
+                        "on-surface": "#dae2fd",
+                        "inverse-surface": "#dae2fd",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-low": "#131b2e",
+                        "on-primary-fixed-variant": "#753400",
+                        "outline": "#a78b7c",
+                        "inverse-on-surface": "#283044",
+                        "on-tertiary-fixed-variant": "#523c72",
+                        "on-primary-container": "#5c2800",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#060e20",
+                        "tertiary-container": "#ae95d2",
+                        "tertiary": "#d6bbfb",
+                        "primary-fixed": "#ffdbc8",
+                        "secondary": "#a6e6ff",
+                        "action-orange": "#ff7a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding": "32px",
+                        "base": "8px",
+                        "section-margin": "48px",
+                        "gutter": "24px",
+                        "card-gap": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "metric-xl": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0b1326;
+            font-family: 'Inter', sans-serif;
+            color: #dae2fd;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-item-active {
+            background: #ff7a00;
+            color: #ffffff;
+            box-shadow: 0 4px 14px 0 rgba(255, 122, 0, 0.39);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-full w-[10px] bg-surface-container dark:bg-surface-container-high border-r border-outline-variant z-50"></aside>
+<!-- Main Content Area -->
+<main class="ml-[10px] min-h-screen p-container-padding flex flex-col gap-gutter">
+<!-- Header Actions -->
+<div class="flex justify-between items-center w-full mb-4">
+<div class="flex gap-4">
+
+
+</div>
+
+</div>
+<!-- Hero Section -->
+<section class="relative w-full h-[320px] rounded-xl overflow-hidden glass-card group" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<img alt="High-performance automotive visual" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="A side view of a modern dark blue supercar speeding along a desert highway at dusk. The sky is a beautiful gradient of deep orange, purple, and indigo. The mountains in the background are silhouetted against the fading light. Motion blur on the road and wheels conveys a high-speed marketing command center aesthetic, blending luxury with precision engineering and high-performance analytical vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5SitNQsbyOJwaTtQB4FwFOc02b7GzuLEg9_DaBJxWVTgSbAp3lqHJb7E_gdxbxIBb0mznbyBuKH_JK_u0AVTpDD4BVHM4qSCnzCOsU6D8gWFbYEljloDZxWkFzj1FiN6TpvKH8RrIWfQBHm2vxkoKQea_03nKjayTDX1833JQgg04yGdMc-P0991-Gr-n2Y2Q3ZSHnahwN0Vczzq_V7FnShZ8QPJRDn2v2bWRmkfg6-cR84sZsvoM_OiIgT4wXjMnOz5fdZ9Pg60">
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</section>
+<!-- KPI Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap">
+<div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[160px] hover:border-primary/50 transition-colors group" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest">InvestmentO</span>
+
+</div>
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-label-sm text-primary">
+
+
+</div>
+</div>
+<div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[160px] hover:border-primary/50 transition-colors group" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest">CTR</span>
+
+</div>
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container">ads_click</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-label-sm text-secondary-container">
+
+
+</div>
+</div>
+<div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[160px] hover:border-primary/50 transition-colors group" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest">CPC</span>
+
+</div>
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">monetization_on</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-label-sm text-error">
+
+
+</div>
+</div>
+<div class="glass-card p-8 rounded-xl flex flex-col justify-between min-h-[160px] hover:border-primary/50 transition-colors group" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest">Conv. Rate</span>
+
+</div>
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container">percent</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-label-sm text-secondary-container">
+
+
+</div>
+</div>
+</div>
+<!-- Main Analytics Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-card-gap mt-4">
+<!-- Funil de Leads (Middle Left) -->
+<div class="lg:col-span-5 glass-card p-8 rounded-xl" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">filter_list</span>
+<h3 class="text-title-md font-title-md">Funil de Leads</h3>
+</div>
+<div class="space-y-4">
+<!-- Stage 1: Impressions -->
+<div class="relative w-full h-24 bg-secondary-container/10 rounded-lg flex items-center px-6 overflow-hidden border border-secondary-container/20">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary-container"></div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container">visibility</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant">Impressões</p>
+</div>
+</div>
+</div>
+<!-- Stage 2: Clicks -->
+<div class="relative w-[85%] mx-auto h-24 bg-action-orange/10 rounded-lg flex items-center px-6 overflow-hidden border border-action-orange/20">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-action-orange"></div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-action-orange/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-action-orange">touch_app</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant">Cliques</p>
+</div>
+</div>
+</div>
+<!-- Stage 3: Leads -->
+<div class="relative w-[70%] mx-auto h-24 bg-surface-container-highest rounded-lg flex items-center px-6 overflow-hidden border border-outline-variant">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-on-surface-variant"></div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">person_add</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant">Leads</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Leads por Plataforma (Middle Center) -->
+<div class="lg:col-span-3 glass-card p-8 rounded-xl flex flex-col" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex items-center gap-3 mb-10">
+<span class="material-symbols-outlined text-primary">hub</span>
+<h3 class="text-title-md font-title-md">Leads por Plataforma</h3>
+</div>
+</div>
+<!-- Valor por Plataforma (Middle Right) -->
+<div class="lg:col-span-4 glass-card p-8 rounded-xl flex flex-col" style="transform: translateY(0px); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="flex items-center gap-3 mb-10">
+<span class="material-symbols-outlined text-secondary-container">query_stats</span>
+<h3 class="text-title-md font-title-md">Valor por Plataforma</h3>
+</div>
+</div>
+</div>
+<!-- Bottom Footer Placeholder -->
+</main>
+<script>
+        // Simple micro-interactions
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-2px)';
+                card.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0px)';
+            });
+        });
+    </script>
+
+
+</body></html>
